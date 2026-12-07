@@ -1315,6 +1315,18 @@ html:not(.js) .chat, html:not(.js) #mbar-ask { display: none; }
   }
   .chat__launcher { opacity: 0; visibility: hidden; transition: transform var(--t-hover) var(--ease), opacity var(--t-hover) var(--ease), visibility 0s linear var(--t-hover); }
   .bar-off .chat__launcher { opacity: 1; visibility: visible; transition: transform var(--t-hover) var(--ease), opacity var(--t-ui) var(--ease), visibility 0s; }
+  /* Phone keyboard: the panel is sized to the visible area above the keyboard (--vv-top/--vv-h from visualViewport), never under it */
+  .chat__panel {
+    position: fixed;
+    left: 0.75rem; right: 0.75rem;
+    top: auto;
+    bottom: calc(100% - var(--vv-top, 0px) - var(--vv-h, 100%) + 0.75rem);
+    max-height: calc(var(--vv-h, 100dvh) - 1.5rem);
+  }
+  .kb-open .chat__panel { top: calc(var(--vv-top, 0px) + 0.5rem); bottom: auto; height: calc(var(--vv-h, 100dvh) - 1rem); max-height: none; }
+  .kb-open .chat__chips, .kb-open .chat__links, .kb-open .chat__fine { display: none; }
+  .kb-open .chat__log { min-height: 0; }
+  .kb-open .chat__foot { padding-bottom: var(--s3); }
 }
 
 /* 17 Mobile action bar ---------------------------------------------------- */

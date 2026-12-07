@@ -1028,6 +1028,35 @@ var STUDIO_NAME = 'Mattia';
     return best;
   }
 
+  // Keyboard-aware layout: publish the visible area (above the on-screen keyboard) as CSS vars,
+  // and flag .kb-open while a text field has focus and the keyboard takes space.
+  const coarse = window.matchMedia('(pointer: coarse)');
+  function initKeyboard() {
+    const vv = window.visualViewport;
+    const root = document.documentElement;
+    if (!vv) return;
+    const isField = (el) => el && (el.tagName === 'TEXTAREA' || (el.tagName === 'INPUT' && !/^(button|submit|checkbox|radio|range|file|reset|image|color)$/.test(el.type)) || el.isContentEditable);
+    const sync = () => {
+      root.style.setProperty('--vv-h', vv.height + 'px');
+      root.style.setProperty('--vv-top', vv.offsetTop + 'px');
+      const kb = isField(document.activeElement) && vv.height < window.innerHeight * 0.85;
+      root.classList.toggle('kb-open', kb);
+      const log = document.getElementById('chat-log');
+      if (kb && log) log.scrollTop = log.scrollHeight;
+    };
+    vv.addEventListener('resize', sync);
+    vv.addEventListener('scroll', sync);
+    document.addEventListener('focusin', (event) => {
+      sync();
+      // In-page fields (forms, calculators): once the keyboard is up, keep the field in view.
+      if (isField(event.target) && !event.target.closest('.chat')) {
+        setTimeout(() => event.target.scrollIntoView({ block: 'center', behavior: 'smooth' }), 350);
+      }
+    });
+    document.addEventListener('focusout', () => setTimeout(sync, 50));
+    sync();
+  }
+
   function initChat() {
     const chat = $('#chat');
     if (!chat) return;
@@ -1043,7 +1072,8 @@ var STUDIO_NAME = 'Mattia';
       opener = from || launcher;
       chat.classList.add('is-open');
       launcher.setAttribute('aria-expanded', 'true');
-      input.focus({ preventScroll: true });
+      // On touch phones, don't pop the keyboard on open: show the suggested questions first.
+      if (!coarse.matches) input.focus({ preventScroll: true });
     };
     const close = (returnFocus = true) => {
       if (!isOpen()) return;
@@ -1247,7 +1277,7 @@ var STUDIO_NAME = 'Mattia';
 
   // Each part runs on its own, so a page that lacks one part's markup never stops the others.
   [initIntro, initSoonLinks, initApply, initTerms, initLoad, initReveals, initCountUps, initHeader, initMenus, initCurrent,
-    initMobileNav, initChooser, initTypeable, initEstimator, initDscr, initTabs, initDeals, initFooter, initChat, initReviews, initMobileBar
+    initMobileNav, initChooser, initTypeable, initEstimator, initDscr, initTabs, initDeals, initFooter, initKeyboard, initChat, initReviews, initMobileBar
   ].forEach((start) => {
     try { start(); } catch (error) { if (window.console) console.warn('ECF kit:', start.name, error); }
   });
