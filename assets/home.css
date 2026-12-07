@@ -1,0 +1,156 @@
+/* Express Capital Financing · home page only (hero with the terms card, proof band). Loads after site.css. */
+
+/* 6 Hero: copy on the left, the terms card on the right -------------------- */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--white);
+}
+.hero__photo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 62%;
+}
+/* One flat navy veil over the photo: no gradient */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--ink);
+  opacity: 0.72;
+}
+.hero__in {
+  display: grid;
+  gap: var(--s5);
+  padding-block: 1.75rem calc(2rem + var(--proof-lap));
+}
+.hero__copy { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s3); min-width: 0; }
+.hero__label { font-size: var(--fs-2); font-weight: 600; color: var(--cream); }
+.hero__title {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(var(--fd-2), 4.2vw, var(--fd-4));
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.hero__lede { max-width: 34rem; font-size: var(--fs-3); line-height: 1.55; color: var(--cream); }
+.hero__lede-more, .hero__call, .trust__text--forbes { display: none; }
+.hero__trust { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s5); min-height: 2.75rem; }
+.trust { display: flex; align-items: center; gap: var(--s3); }
+.trust__badge { width: 4rem; }
+.trust__score { font-family: var(--display); font-weight: 500; font-size: var(--fd-1); line-height: 1; letter-spacing: -0.02em; }
+.trust__text { display: flex; flex-direction: column; gap: 0.125rem; font-size: var(--fs-1); color: var(--cream); max-width: 13rem; }
+.trust__text strong { font-weight: 600; color: var(--white); }
+.hero__call .u { padding: var(--s2) 0; --u-offset: 4px; }
+
+/* Terms card: the form-start. Cream, so the green button has its full contrast. */
+.terms {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  min-width: 0;
+  padding: var(--s4);
+  background: var(--cream);
+  color: var(--navy);
+  border-top: 2px solid var(--gold);
+  border-radius: var(--radius);
+  box-shadow: 0 0 0 1px var(--line), 0 24px 48px -36px rgba(24, 27, 49, 0.45);
+}
+.terms :focus-visible { outline-color: var(--navy); }
+.terms__title { font-family: var(--display); font-weight: 500; font-size: var(--fd-1); line-height: 1.15; letter-spacing: -0.01em; }
+.terms__row { display: flex; flex-direction: column; gap: var(--s2); }
+.terms__label { font-size: var(--fs-2); font-weight: 600; }
+.terms .opts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.terms .opt__face { min-height: 3rem; padding: var(--s1) var(--s2); justify-content: center; text-align: center; }
+.money { position: relative; display: flex; }
+.money__sym { position: absolute; left: 1rem; top: 50%; transform: translateY(-50%); font-size: var(--fs-3); font-weight: 600; color: var(--muted); pointer-events: none; }
+.money__input {
+  width: 100%;
+  height: 3.25rem;
+  padding: 0 var(--s4) 0 var(--s6);
+  border: 1px solid var(--navy);
+  border-radius: var(--radius);
+  background: var(--white);
+  font-size: var(--fs-3);
+  font-weight: 600;
+}
+.money__input::placeholder { color: var(--muted); font-weight: 400; opacity: 1; }
+.terms__line { min-height: 2.9em; font-size: var(--fs-2); font-weight: 500; line-height: 1.45; }
+.terms__hint { margin-top: calc(-1 * var(--s2)); font-size: var(--fs-1); color: var(--muted); }
+.terms__go { width: 100%; }
+.terms .btn--primary { box-shadow: none; }
+.terms .assure { justify-content: center; }
+.terms__compare { align-self: center; padding: var(--s2) 0; font-size: var(--fs-2); --u-offset: 4px; }
+
+@media (max-width: 639.98px) {
+  /* Phones: the card drops its title and labels so the button stays above the fold */
+  .terms__title, .terms__label {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+@media (min-width: 640px) {
+  .hero__in { gap: var(--s6); padding-block: 3rem calc(3rem + var(--proof-lap)); }
+  .hero__copy { gap: var(--s4); }
+  .hero__lede { font-size: var(--fs-3); }
+  .hero__lede-more { display: inline; }
+  .hero__call { display: block; }
+  .trust__text--forbes { display: flex; }
+  .trust__badge { width: 6rem; }
+  .trust__score { font-size: 2.5rem; }
+  .trust__text { font-size: var(--fs-2); }
+  .terms { max-width: 27.5rem; padding: var(--s5); }
+}
+@media (min-width: 1000px) {
+  .hero__in {
+    grid-template-columns: minmax(0, 1fr) 27.5rem;
+    gap: var(--s8);
+    align-items: center;
+    padding-block: 4.5rem calc(4.5rem + var(--proof-lap));
+  }
+}
+
+/* 7 Proof band ------------------------------------------------------------ */
+.proof { position: relative; z-index: 2; margin-top: calc(-1 * var(--proof-lap)); }
+.proof__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: var(--white);
+  box-shadow: 0 0 0 1px var(--line), 0 24px 48px -36px rgba(24, 27, 49, 0.45);
+  margin-inline: calc(-1 * var(--gutter));
+}
+.proof__item { display: flex; flex-direction: column; gap: var(--s1); padding: 1.25rem var(--gutter); border-top: 1px solid var(--line); }
+.proof__item:nth-child(even) { border-left: 1px solid var(--line); padding-left: var(--s4); }
+.proof__item:last-child { grid-column: 1 / -1; border-left: 0; padding-left: var(--gutter); }
+.proof__big {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(var(--fd-1), 3vw, var(--fd-2));
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  white-space: nowrap;
+}
+.proof__small { font-size: var(--fs-2); color: var(--muted); }
+
+@media (min-width: 900px) {
+  .proof__grid { grid-template-columns: repeat(5, minmax(0, 1fr)); margin-inline: 0; }
+  .proof__item, .proof__item:nth-child(even), .proof__item:last-child {
+    grid-column: auto;
+    padding: var(--s5) var(--s5) var(--s6);
+    border-top: 0;
+    border-left: 1px solid var(--line);
+  }
+  .proof__item:first-child { border-left: 0; }
+}
+

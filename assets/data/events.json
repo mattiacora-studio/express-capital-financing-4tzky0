@@ -1,0 +1,314 @@
+{
+ "events": [
+  {
+   "slug": "ecf-leverage-con-ft-lauderdale",
+   "title": "Leverage Con Ft Lauderdale",
+   "start": "2027-01-13",
+   "end": null,
+   "venue": "Broward County Convention Center, Ft. Lauderdale, FL",
+   "type": "Conference",
+   "summary": "Meet the ECF team in person. Bring a deal: Fix & Flip and Ground-Up loans close in as little as 5–7 days, with approval in 24–48 hours.",
+   "href": "resources/events/ecf-leverage-con-ft-lauderdale.html"
+  },
+  {
+   "slug": "clba-conference-expo",
+   "title": "2026 CLBA Conference & Expo",
+   "start": "2026-11-02",
+   "end": "2026-11-04",
+   "venue": "JW Marriott Indianapolis, Indianapolis, IN",
+   "type": "Conference",
+   "summary": "Join us at the 2026 CLBA Conference + Expo, where brokers, lenders, and industry leaders come together for insightful educational sessions and impactful networking opportunities.",
+   "href": "resources/events/clba-conference-expo.html"
+  },
+  {
+   "slug": "npla-conference",
+   "title": "NPLA Conference",
+   "start": "2026-06-22",
+   "end": null,
+   "venue": "Hard Rock Hotel & Casino, Atlantic City, NJ",
+   "type": "Conference",
+   "summary": "As the largest nonbank real estate lending conference in the country, the NPLA Conference features industry experts with insights and experience on the latest trends and developments in private lending.",
+   "href": "resources/events/npla-conference.html"
+  },
+  {
+   "slug": "leveragecon-8",
+   "title": "LeverageCon 8",
+   "start": "2026-05-20",
+   "end": null,
+   "venue": "Hilton Miami Blue Lagoon",
+   "type": "Conference",
+   "summary": "LeverageCon 8, Hilton Miami Blue Lagoon, Wednesday, May 20, 2026.",
+   "href": "resources/events/leveragecon-8.html"
+  },
+  {
+   "slug": "imns-bulid-to-rent",
+   "title": "IMN’s Build-to-Rent",
+   "start": "2026-03-16",
+   "end": "2026-03-17",
+   "venue": "Grand Hyatt Nashville, Nashville, TN",
+   "type": "Conference",
+   "summary": "Connect with the largest gathering of senior builders, developers, investors, and operators anywhere.",
+   "href": "resources/events/imns-bulid-to-rent.html"
+  },
+  {
+   "slug": "loews-miami-beach-hotel-miami-fl",
+   "title": "The National Private Lenders Conference",
+   "start": "2026-03-15",
+   "end": "2026-03-17",
+   "venue": "Loews Miami Beach Hotel, Miami, FL",
+   "type": "Conference",
+   "summary": "The National Private Lenders Conference, Loews Miami Beach Hotel, Miami, FL, March 15–17, 2026.",
+   "href": "resources/events/loews-miami-beach-hotel-miami-fl.html"
+  },
+  {
+   "slug": "refinance-2026",
+   "title": "Refinance 2026",
+   "start": "2026-03-11",
+   "end": null,
+   "venue": "The Hudson Grand",
+   "type": "Conference",
+   "summary": "ReFinance Summit is an exclusive event designed for mortgage brokers, lenders, and select service providers to connect, collaborate, and lead.",
+   "href": "resources/events/refinance-2026.html"
+  },
+  {
+   "slug": "imn-dscr-rtl",
+   "title": "IMN DSCR/RTL",
+   "start": "2026-01-15",
+   "end": "2026-01-16",
+   "venue": "JW Marriott Miami Turnberry",
+   "type": "Conference",
+   "summary": "With speakers from a diverse cross-section of RTL & DSCR spaces, represented in a variety of sessions shaped by months of industry research, this event provides a unique educational experience, delivering actionable insights into the…",
+   "href": "resources/events/imn-dscr-rtl.html"
+  },
+  {
+   "slug": "triple-play-2025",
+   "title": "Triple Play 2025",
+   "start": "2025-12-09",
+   "end": "2025-12-10",
+   "venue": "Atlantic City Convention Center",
+   "type": "Conference",
+   "summary": "The Triple Play REALTOR® Convention & Trade Expo has attracted thousands of REALTORS®, brokers, appraisers, and other real estate professionals to the largest real estate convention and trade show of its kind in the U.S.",
+   "href": "resources/events/triple-play-2025.html"
+  },
+  {
+   "slug": "imn-sfr-forum",
+   "title": "IMN SFR Forum",
+   "start": "2025-12-02",
+   "end": "2025-12-04",
+   "venue": "Fairmont Scottsdale Princess",
+   "type": "Conference",
+   "summary": "Where the SFR industry meets and make decisions. The 13th annual event will host over 1,800 SFR decision-makers including:",
+   "href": "resources/events/imn-sfr-forum.html"
+  },
+  {
+   "slug": "nyc-real-estate-expo",
+   "title": "NYC Real Estate Expo",
+   "start": "2025-10-28",
+   "end": null,
+   "venue": "New York Marriott Marquis",
+   "type": "Expo",
+   "summary": "NYC Real Estate Expo, New York Marriott Marquis, Tuesday, October 28, 2025.",
+   "href": "resources/events/nyc-real-estate-expo.html"
+  },
+  {
+   "slug": "clba-orlando",
+   "title": "CLBA Orlando",
+   "start": "2025-10-27",
+   "end": "2025-10-29",
+   "venue": "Renaissance Orlando at SeaWorld",
+   "type": "Conference",
+   "summary": "The CLBA proudly invites you to our 2nd Annual Conference and Expo, an exceptional event focused on unlocking knowledge and building connections.",
+   "href": "resources/events/clba-orlando.html"
+  },
+  {
+   "slug": "leveragecon-6",
+   "title": "LeverageCon 6",
+   "start": "2025-09-07",
+   "end": "2025-09-08",
+   "venue": "Omni Hotel Nashville",
+   "type": "Conference",
+   "summary": "Join us at LeverageCon 6 – Nashville, TN for an exciting event filled with networking, learning, and fun!",
+   "href": "resources/events/leveragecon-6.html"
+  },
+  {
+   "slug": "pcgs-bi-annual-real-estate-networking-event",
+   "title": "PCG’s Bi-Annual Real Estate Networking Event",
+   "start": "2025-06-25",
+   "end": null,
+   "venue": "Jersey Cyclone Brewing Company",
+   "type": "Networking",
+   "summary": "Twice a year Peoples Capital Group hosts a real estate networking event open to the public.",
+   "href": "resources/events/pcgs-bi-annual-real-estate-networking-event.html"
+  },
+  {
+   "slug": "npla-atlantic-city-silver-sponsor",
+   "title": "NPLA Atlantic City",
+   "start": "2025-06-23",
+   "end": null,
+   "venue": "1000 Boardwalk, Atlantic City, NJ",
+   "type": "Conference",
+   "summary": "NPLA Atlantic City, 1000 Boardwalk, Atlantic City, NJ, Monday, June 23, 2025.",
+   "href": "resources/events/npla-atlantic-city-silver-sponsor.html"
+  },
+  {
+   "slug": "dig-event",
+   "title": "DIG Event",
+   "start": "2025-06-19",
+   "end": null,
+   "venue": "Whitemarsh Valley Event Center",
+   "type": "Networking",
+   "summary": "Missed Opportunities? Strategies you may not have thought about to keep your pipeline FULL!",
+   "href": "resources/events/dig-event.html"
+  },
+  {
+   "slug": "north-njs-8th-real-estate-investors-expo",
+   "title": "North NJ’s 8th Real Estate Investors Expo",
+   "start": "2025-06-14",
+   "end": null,
+   "venue": "Hilton Hasbrouck Heights/Meadowlands",
+   "type": "Expo",
+   "summary": "Have you ever wanted to network or learn from the top real estate investors in the state? If yes, then this is an event not to miss!",
+   "href": "resources/events/north-njs-8th-real-estate-investors-expo.html"
+  },
+  {
+   "slug": "southeast-real-estate-expo",
+   "title": "Southeast Real Estate Expo",
+   "start": "2025-05-29",
+   "end": null,
+   "venue": "Huguenot Mill and Loft",
+   "type": "Expo",
+   "summary": "​The Southeast Real Estate Expo targets the dynamic real estate markets of North Carolina, South Carolina and Georgia.",
+   "href": "resources/events/southeast-real-estate-expo.html"
+  },
+  {
+   "slug": "nationalprivate-lendersconference",
+   "title": "National Private Lenders Conference",
+   "start": "2025-03-16",
+   "end": "2025-03-17",
+   "venue": "Loews Miami Beach Hotel",
+   "type": "Conference",
+   "summary": "National Private Lenders Conference, Loews Miami Beach Hotel, March 16–17, 2025.",
+   "href": "resources/events/nationalprivate-lendersconference.html"
+  },
+  {
+   "slug": "sfr-success-a-beginners-guide-to-single-family-rentals-with-hubzu-ecf",
+   "title": "SFR Success: A Beginner’s Guide to Single Family Rentals with Hubzu & ECF",
+   "start": "2025-02-27",
+   "end": null,
+   "venue": "Online",
+   "type": "Webinar",
+   "summary": "Whether you’re starting from scratch or looking to pivot into single-family rental (SFR) investments, this webinar is your stepping stone to success.",
+   "href": "resources/events/sfr-success-a-beginners-guide-to-single-family-rentals-with-hubzu-ecf.html"
+  },
+  {
+   "slug": "nycs-6th-real-estate-investors-expo",
+   "title": "NYC’s 6th Real Estate Investors Expo",
+   "start": "2025-02-22",
+   "end": null,
+   "venue": "1535 Broadway, New York, NY",
+   "type": "Expo",
+   "summary": "At NY’s 6th Real Estate Investors Expo, you’ll get actionable insights from local investors who’ve built successful portfolios.",
+   "href": "resources/events/nycs-6th-real-estate-investors-expo.html"
+  },
+  {
+   "slug": "pas-8th-real-estate-investors-expo",
+   "title": "PA’s 8th Real Estate Investors Expo",
+   "start": "2025-01-18",
+   "end": null,
+   "venue": "The Alloy Hotel, King of Prussia, PA",
+   "type": "Expo",
+   "summary": "Join us for a full day of actionable learning and networking with local investors who are already successful in your backyard.",
+   "href": "resources/events/pas-8th-real-estate-investors-expo.html"
+  },
+  {
+   "slug": "triple-play-2024",
+   "title": "Triple Play 2024",
+   "start": "2024-12-09",
+   "end": "2024-12-12",
+   "venue": "Atlantic City Convention Center",
+   "type": "Conference",
+   "summary": "The Triple Play REALTOR® Convention & Trade Expo has attracted thousands of REALTORS®, brokers, appraisers, and other real estate professionals to the largest real estate convention and trade show of its kind in the U.S.",
+   "href": "resources/events/triple-play-2024.html"
+  },
+  {
+   "slug": "south-jersey-real-estate-investors-association",
+   "title": "South Jersey Real Estate Investors Association",
+   "start": "2024-08-20",
+   "end": null,
+   "venue": "The Holiday Inn, Cherry Hill, NJ",
+   "type": "Networking",
+   "summary": "This Expo will provide information for both novice and seasoned investors",
+   "href": "resources/events/south-jersey-real-estate-investors-association.html"
+  },
+  {
+   "slug": "express-capital-financing-brings-you-rental-360",
+   "title": "Express Capital Financing brings you: Rental 360",
+   "start": "2024-07-09",
+   "end": null,
+   "venue": "Online",
+   "type": "Webinar",
+   "summary": "From finding deals to analyzing investment opportunities, Martin Chera will guide you every step of the way!",
+   "href": "resources/events/express-capital-financing-brings-you-rental-360.html"
+  },
+  {
+   "slug": "pcgs-real-estate-networking-event-underwriting-real-estate-development",
+   "title": "PCG’s Real Estate Networking Event: Underwriting Real Estate Development",
+   "start": "2024-06-18",
+   "end": null,
+   "venue": "Jersey Cyclone Brewing Company",
+   "type": "Networking",
+   "summary": "Networking- unlimited tickets, pre-event marketing and a chance to address the room at the event.",
+   "href": "resources/events/pcgs-real-estate-networking-event-underwriting-real-estate-development.html"
+  },
+  {
+   "slug": "sjreia-toms-river-subgroup",
+   "title": "SJREIA Toms River Subgroup",
+   "start": "2024-06-06",
+   "end": null,
+   "venue": "B2 Bistro + Bar",
+   "type": "Networking",
+   "summary": "Martin Chera will advise on how to properly diversify your lead generation strategy to optimize for success.",
+   "href": "resources/events/sjreia-toms-river-subgroup.html"
+  },
+  {
+   "slug": "npla",
+   "title": "The National Private Lenders Conference",
+   "start": "2024-06-22",
+   "end": null,
+   "venue": "The Hard Rock Hotel & Casino, Atlantic City",
+   "type": "Conference",
+   "summary": "The National Private Lenders Conference, The Hard Rock Hotel & Casino, Atlantic City, Saturday, June 22, 2024.",
+   "href": "resources/events/npla.html"
+  },
+  {
+   "slug": "aapl-annual-conference",
+   "title": "AAPL Annual Conference",
+   "start": "2025-11-09",
+   "end": "2025-11-11",
+   "venue": "Caesars Palace",
+   "type": "Conference",
+   "summary": "The American Association of Private Lenders is the oldest and largest national association for the private lending industry.",
+   "href": "resources/events/aapl-annual-conference.html"
+  },
+  {
+   "slug": "b2b-finance-expo",
+   "title": "B2B Finance Expo",
+   "start": "2024-09-22",
+   "end": null,
+   "venue": "The Wynn Hotel, Las Vegas",
+   "type": "Expo",
+   "summary": "This groundbreaking event will bring together the commercial finance industry from small business lending, factoring, merchant cash advance, equipment leasing, and SBA lending.",
+   "href": "resources/events/b2b-finance-expo.html"
+  },
+  {
+   "slug": "leveragecon-5",
+   "title": "LeverageCon 5",
+   "start": null,
+   "end": null,
+   "venue": null,
+   "type": "Conference",
+   "summary": "Flippers, builders, contractors, private lenders, wholesalers, rehabbers, investors, rental property owners, realtors, brokers, property managers, asset managers, service providers, appraisal experts, title and escrow, private credit,…",
+   "href": "resources/events/leveragecon-5.html"
+  }
+ ]
+}
